@@ -9,6 +9,22 @@ without hopping between windows, and you answer from your Mac or your phone.
 
 ![One terminal, then a dozen. Which one is waiting for you? In Pofyland every agent becomes a Pofy.](docs/pofyland-kaos.gif)
 
+## Install in 3 steps (no GitHub knowledge needed)
+
+You don't need a GitHub account. Everything happens on your Mac:
+
+1. **Open Terminal:** press <kbd>⌘ Command</kbd> + <kbd>Space</kbd>, type `Terminal`, press <kbd>Return</kbd>.
+2. **Copy this line:** move the mouse over the grey box below and click the copy icon on its right.
+
+   ```sh
+   curl -fsSL https://raw.githubusercontent.com/konuksev/Pofyland/main/install.sh | sh
+   ```
+
+3. **Paste it into Terminal** (<kbd>⌘ Command</kbd> + <kbd>V</kbd>) and press <kbd>Return</kbd>.
+
+Within a minute Pofyland opens by itself and a short guide walks you through the rest.
+Rather not use Terminal? [Download the app instead](#manual-install). Stuck? Ask in the [Telegram group](https://t.me/+nYWyvW484xxmYjBk).
+
 ## Who it's for
 
 Developers who run several Claude Code sessions in parallel and keep asking "which terminal was that, which one needed my OK".
@@ -70,7 +86,7 @@ Tailscale's encrypted network, to your own devices only. Once a day the app chec
 **Requirements:** macOS 13 or newer, Apple Silicon or Intel. [Claude Code](https://claude.com/claude-code) installed
 (`claude` works in Terminal; without it Pofyland still installs and you add the plugin later from the menu).
 
-Open Terminal, paste, press Enter:
+Open Terminal (<kbd>⌘ Command</kbd> + <kbd>Space</kbd>, type `Terminal`, <kbd>Return</kbd>), paste this line, press <kbd>Return</kbd>:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/konuksev/Pofyland/main/install.sh | sh
@@ -100,12 +116,14 @@ Options: `POFYLAND_VERSION=v1.0.3` (a specific version), `POFYLAND_DEST=~/Applic
 
 ## Manual install
 
-1. From the [latest release](https://github.com/konuksev/Pofyland/releases/latest) download the file for your chip: `Pofyland-…-arm64.dmg` (Apple Silicon)
-   or `Pofyland-…-x86_64.dmg` (Intel).
-2. Open it and drag **Pofyland** into **Applications**.
-3. The app isn't Apple-signed yet, so macOS blocks the first launch: **System Settings → Privacy & Security**, the *"Pofyland was blocked"* row at the
+1. Find out which chip your Mac has: click the Apple logo () at the top-left of the screen → **About This Mac**. If the *Chip* line says **Apple M1, M2, M3, M4…**, it's Apple Silicon;
+   if it says *Processor … Intel*, it's Intel.
+2. Open the [latest release](https://github.com/konuksev/Pofyland/releases/latest), scroll down to **Assets** and click the matching file:
+   `Pofyland-…-arm64.dmg` for Apple Silicon, `Pofyland-…-x86_64.dmg` for Intel. (Ignore the "Source code" files.)
+3. Open the downloaded file and drag **Pofyland** into **Applications**.
+4. The app isn't Apple-signed yet, so macOS blocks the first launch: **System Settings → Privacy & Security**, the *"Pofyland was blocked"* row at the
    bottom, **Open Anyway**. Or in Terminal: `xattr -dr com.apple.quarantine /Applications/Pofyland.app`
-4. Open it; the first-launch guide is as above.
+5. Open it; the first-launch guide is as above.
 
 ## Update and uninstall
 
