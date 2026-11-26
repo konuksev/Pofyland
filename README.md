@@ -6,6 +6,12 @@ answer come up to the glass and call you, the finished ones settle on the bottom
 without hopping between windows, and you answer from your Mac or your phone.
 
 [![Telegram](https://img.shields.io/badge/Telegram-community-26A5E4?logo=telegram&logoColor=white)](https://t.me/+nYWyvW484xxmYjBk)
+[![X](https://img.shields.io/badge/X-@pofyland-000000?logo=x&logoColor=white)](https://x.com/pofyland)
+[![YouTube](https://img.shields.io/badge/YouTube-@pofy--land-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@pofy-land)
+[![TikTok](https://img.shields.io/badge/TikTok-@pofyland-000000?logo=tiktok&logoColor=white)](https://www.tiktok.com/@pofyland)
+[![Instagram](https://img.shields.io/badge/Instagram-@pofyland-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/pofyland)
+[![Threads](https://img.shields.io/badge/Threads-@pofyland-000000?logo=threads&logoColor=white)](https://www.threads.net/@pofyland)
+[![Facebook](https://img.shields.io/badge/Facebook-Pofyland-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/pofyland)
 
 ![One terminal, then a dozen. Which one is waiting for you? In Pofyland every agent becomes a Pofy.](docs/pofyland-kaos.gif)
 
@@ -165,6 +171,8 @@ Still stuck? Paste the output into an [issue](https://github.com/konuksev/Pofyla
 This repo holds the downloadable releases and the install scripts; the source lives in a separate repo.
 Found a problem? Open a [bug report](https://github.com/konuksev/Pofyland/issues/new?template=bug_report.yml).
 Chat with other users, get quick help and hear about new releases in the [Telegram group](https://t.me/+nYWyvW484xxmYjBk).
+Follow Pofyland on [X](https://x.com/pofyland), [YouTube](https://www.youtube.com/@pofy-land), [TikTok](https://www.tiktok.com/@pofyland),
+[Instagram](https://www.instagram.com/pofyland), [Threads](https://www.threads.net/@pofyland) and [Facebook](https://www.facebook.com/pofyland).
 Have an idea or a question? Start a thread in [Discussions](https://github.com/konuksev/Pofyland/discussions); see what's planned on the
 [roadmap](https://github.com/users/konuksev/projects). How to help: [CONTRIBUTING.md](CONTRIBUTING.md). Security problems: [SECURITY.md](SECURITY.md).
 
